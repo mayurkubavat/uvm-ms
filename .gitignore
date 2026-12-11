@@ -1,0 +1,6 @@
+build/
+*.vcd
+*.fst
+*.xml
+crave.cfg
+*.log
